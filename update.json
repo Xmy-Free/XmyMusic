@@ -1,0 +1,8 @@
+{
+  "versionCode": 12,
+  "versionName": "3.0",
+  "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v3.0/app-release.apk",
+  "sha256": "902869bcfa9078908ec54141eadfff97721ae616adc69d8cbad0b808941431ed",
+  "size": 3482424,
+  "updateMessage": "悬浮窗手势改版（去除上一首、长按右滑收起为竖杠、竖杠左滑展开、玻璃拟态磨砂质感）；曲库扫描静默化且仅进程首次启动扫描；三页滑动方向反转；随机/指定歌手页无多余文字；GitHub Releases 全自动更新（检查、下载、SHA-256 校验、无障碍自动安装）"
+}
