@@ -1,8 +1,8 @@
 {
-    "versionCode": 24,
-    "versionName": "4.6",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.6/app-release.apk",
-    "sha256": "6e8efe1aee3635679928c2a4d9056a58b0586f88252fb144e3c62b1167d21b6c",
-    "size": 3535016,
-    "updateMessage": "歌曲文件夹内每首歌曲卡片新增“播放 N 次”统计，并按播放次数从高到低排列（同次数保持原顺序）；首页文件夹、随机列表与搜索不展示播放次数，不新增其他界面功能；播放次数异步批量持久化，严格按有效收听时长超过 15 秒计数一次，支持暂停恢复、后台锁屏、切歌循环重播、进程重启与覆盖更新保留，并兼容歌曲重命名/修改歌手/文件夹重命名后的统计迁移"
+    "versionCode": 25,
+    "versionName": "4.7",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.7/app-release.apk",
+    "sha256": "826bc5e42032375aec8656edb989d0b79d5f32e4d8e013211a93417e1fd13a51",
+    "size": 3537016,
+    "updateMessage": "修复自动更新时系统安全器调用不起来：后台收到系统安装确认时不再强行拉起，改为发出“新版本已下载完成”通知，点击通知或打开应用后由前台自动调起系统安装器；同时修复安装中状态卡死，再次点击“立即更新”会自动重置并重试；保留播放次数统计、歌名增大、更新安全守护与更新按钮即时响应"
 }
