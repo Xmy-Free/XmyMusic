@@ -1,8 +1,8 @@
 {
-    "versionCode": 17,
-    "versionName": "4.0",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.0/app-release.apk",
-    "sha256": "8a2d877deab68871febe96483bee987d94e4dbe216c410f830a3e0be4e559edd",
-    "size": 3524136,
-    "updateMessage": "悬浮窗按钮改为近透明玻璃拟态与微透明白色图标，展开后显示40秒并渐隐，无交互自动收缩回竖杠；首页按钮消除横线缝隙、图标填满并改为青蓝渐变玻璃；播放模式迁至迷你播放器，双击歌曲名上锁/解锁；去除左下音乐图标与歌手名；进度条滑块改为持续旋转的新app图标并区分已播放/未播放配色；歌手命名规范化；歌曲文件夹改为单层更透明玻璃、面积缩小并只显示数字计数"
+    "versionCode": 18,
+    "versionName": "4.1",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.1/app-release.apk",
+    "sha256": "c2b2dc27236000dd95cabfca388156e880ee86acae8c6b618337ab83ca37d5e8",
+    "size": 3524500,
+    "updateMessage": "重绘首页设置齿轮、搜索放大镜与右下播放模式/上一首/播放暂停/下一首图标，圆角精致且不超出圆形按钮容器；悬浮窗按钮改为透明玻璃拟态底色与微透明冰蓝玻璃色图标，高光/折射/噪点层次更真实；首页歌曲文件夹排列更紧凑、名称字号统一放大至12.5sp、歌曲数目移至名称右侧，排版更精美简约"
 }
