@@ -1,8 +1,8 @@
 {
-    "versionCode":  15,
-    "versionName":  "3.3",
-    "apkUrl":  "https://github.com/Xmy-Free/XmyMusic/releases/download/v3.3/app-release.apk",
-    "sha256":  "9c2a4c5afbf2a8186c1900f152c8945b41f8566ccccbfbb4899acba584ecc8f4",
-    "size":  3487172,
-    "updateMessage":  "首页顶部圆按钮图标放大填满圆形；28个分类改为28个歌单，顶部统计文字居中并应用歌单名称渐变；左下角音乐圆盘播放时旋转（暂停停止），外围带微弱青蓝旋转光环；悬浮窗改为近透明玻璃拟态，按钮图标改为白色；指定歌手模式改用双箭头循环图标"
+    "versionCode":  16,
+    "versionName":  "3.4",
+    "apkUrl":  "https://github.com/Xmy-Free/XmyMusic/releases/download/v3.4/app-release.apk",
+    "sha256":  "dc8156ee51ccfb93a600042be79f55ab8cec6fc14ef883e46b19b11d830fe159",
+    "size":  3489092,
+    "updateMessage":  "扫描曲库自动规范歌曲命名：去掉无损/Hi-Res等前缀标签、歌手括号前缀与尾部Live字样，只保留歌名，保留(中文版)等必要括号字段；修复左右滑动页面时玻璃拟态残影"
 }
