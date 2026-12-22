@@ -1,8 +1,8 @@
 {
-    "versionCode": 23,
-    "versionName": "4.5.1",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.5.1/app-release.apk",
-    "sha256": "5b0a2efaf2fd75e7b3abfe03e4675ac2a69dc21e88e0bc329adb53b012f03f21",
-    "size": 3532596,
-    "updateMessage": "修复 v4.5 自动更新安装启动失败（PackageInstaller 写入流未关闭导致 Files still open）：现在先关闭安装包写入流再提交安装，并增加仅显式调用可信系统安装器的兜底方案；同时保留歌名增大、更新安全守护阻断应用商店下载与更新按钮即时响应"
+    "versionCode": 24,
+    "versionName": "4.6",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.6/app-release.apk",
+    "sha256": "6e8efe1aee3635679928c2a4d9056a58b0586f88252fb144e3c62b1167d21b6c",
+    "size": 3535016,
+    "updateMessage": "歌曲文件夹内每首歌曲卡片新增“播放 N 次”统计，并按播放次数从高到低排列（同次数保持原顺序）；首页文件夹、随机列表与搜索不展示播放次数，不新增其他界面功能；播放次数异步批量持久化，严格按有效收听时长超过 15 秒计数一次，支持暂停恢复、后台锁屏、切歌循环重播、进程重启与覆盖更新保留，并兼容歌曲重命名/修改歌手/文件夹重命名后的统计迁移"
 }
