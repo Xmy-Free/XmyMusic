@@ -1,8 +1,8 @@
 {
-    "versionCode": 20,
-    "versionName": "4.3",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.3/app-release.apk",
-    "sha256": "68ae9d85a96d68c4422c341a35a011d8231b2eb4a451cc762309060ab859845e",
-    "size": 3524244,
-    "updateMessage": "悬浮窗内部玻璃改为几乎完全透明，去除灰黑底托，仅保留白色按钮图标与极淡玻璃光泽；首页歌曲文件夹布局固定在上方，不再随状态移动，露出壁纸星球区域；右下角播放/暂停按钮升级为高级青蓝渐变（冰青高光→清澈青蓝→深邃蓝）并加入顶部高光与细白描边"
+    "versionCode": 21,
+    "versionName": "4.4",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.4/app-release.apk",
+    "sha256": "a1df510df721631b69eaa94bd0c6bfcf61ecfbc55da8e47ce20222f8d2bb9dde",
+    "size": 3526404,
+    "updateMessage": "底部歌曲名称改为左半边居中显示，歌名过长时保留开头并以三个点省略；歌曲最右侧三点菜单新增「修改歌手」：若新歌手是曲库已有的歌手文件夹则自动移出旧文件夹并归入新文件夹，若曲库无该歌手文件夹则保留原文件夹不动且歌手名持久保存；更新安装仅通过系统 PackageInstaller 与系统安装器完成，移除 FileProvider 和第三方共享授权，应用商店无法借授权下载其他软件"
 }
