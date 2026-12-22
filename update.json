@@ -1,8 +1,8 @@
 {
-    "versionCode":  14,
-    "versionName":  "3.2",
-    "apkUrl":  "https://github.com/Xmy-Free/XmyMusic/releases/download/v3.2/app-release.apk",
-    "sha256":  "8ac264d48861ba4a93a3587b4c5acc3defde6579c6aad48e4d5c4e24f43b6a98",
-    "size":  3485792,
-    "updateMessage":  "悬浮窗更小巧精致，三个按钮统一青蓝渐变；长按300ms右滑或拖到屏幕右侧自动收起为极细竖杠，点击竖杠展开，贴右侧不操作自动收缩；修复歌曲列表快速滑动玻璃背景残影；首页文件夹支持长按拖动换位并持久化，精简黄子/犬儒/持心/周存等命名，其他与未知移至英文文件夹前；歌手列表退出返回28分类首页"
+    "versionCode":  15,
+    "versionName":  "3.3",
+    "apkUrl":  "https://github.com/Xmy-Free/XmyMusic/releases/download/v3.3/app-release.apk",
+    "sha256":  "9c2a4c5afbf2a8186c1900f152c8945b41f8566ccccbfbb4899acba584ecc8f4",
+    "size":  3487172,
+    "updateMessage":  "首页顶部圆按钮图标放大填满圆形；28个分类改为28个歌单，顶部统计文字居中并应用歌单名称渐变；左下角音乐圆盘播放时旋转（暂停停止），外围带微弱青蓝旋转光环；悬浮窗改为近透明玻璃拟态，按钮图标改为白色；指定歌手模式改用双箭头循环图标"
 }
