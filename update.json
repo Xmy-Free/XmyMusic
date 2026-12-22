@@ -1,8 +1,8 @@
 {
-    "versionCode": 21,
-    "versionName": "4.4",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.4/app-release.apk",
-    "sha256": "a1df510df721631b69eaa94bd0c6bfcf61ecfbc55da8e47ce20222f8d2bb9dde",
-    "size": 3526404,
-    "updateMessage": "底部歌曲名称改为左半边居中显示，歌名过长时保留开头并以三个点省略；歌曲最右侧三点菜单新增「修改歌手」：若新歌手是曲库已有的歌手文件夹则自动移出旧文件夹并归入新文件夹，若曲库无该歌手文件夹则保留原文件夹不动且歌手名持久保存；更新安装仅通过系统 PackageInstaller 与系统安装器完成，移除 FileProvider 和第三方共享授权，应用商店无法借授权下载其他软件"
+    "versionCode": 22,
+    "versionName": "4.5",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.5/app-release.apk",
+    "sha256": "fddb8217f8ddef1436843d48691c9be050aabb353e0580c72fb82a3a0a0c1503",
+    "size": 3530572,
+    "updateMessage": "底部歌曲名称字号增大并保持左半边居中、过长保留开头并以省略号结尾；新增「更新安全守护」：安装更新时仅通过系统 PackageInstaller 与系统安装器完成，并自动开启仅针对应用商店/下载器的本机网络守护阻断其下载其他软件，同时自动处理小米增强防护的单次安装授权与取消广告软件下载；设置页更新按钮即时响应，已下载新版本时显示「立即更新」一键安装"
 }
