@@ -1,8 +1,8 @@
 {
-    "versionCode": 18,
-    "versionName": "4.1",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.1/app-release.apk",
-    "sha256": "c2b2dc27236000dd95cabfca388156e880ee86acae8c6b618337ab83ca37d5e8",
-    "size": 3524500,
-    "updateMessage": "重绘首页设置齿轮、搜索放大镜与右下播放模式/上一首/播放暂停/下一首图标，圆角精致且不超出圆形按钮容器；悬浮窗按钮改为透明玻璃拟态底色与微透明冰蓝玻璃色图标，高光/折射/噪点层次更真实；首页歌曲文件夹排列更紧凑、名称字号统一放大至12.5sp、歌曲数目移至名称右侧，排版更精美简约"
+    "versionCode": 19,
+    "versionName": "4.2",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.2/app-release.apk",
+    "sha256": "2a39b773b9636059605a5fd368f698b48a514828caefa93d0bb2f6e4b6c94ea9",
+    "size": 3524688,
+    "updateMessage": "E英文歌卡片名称精简为E英文；所有圆形按钮图标与悬浮窗图标适度缩小，留出更舒适边距；悬浮窗按钮与胶囊进一步增强透明玻璃拟态；右下角播放/暂停按钮图标改为白色并加深青蓝渐变底色；停止播放后进度条旋转图标自动停止转动"
 }
