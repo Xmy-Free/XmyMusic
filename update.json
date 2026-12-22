@@ -1,8 +1,8 @@
 {
-    "versionCode":  16,
-    "versionName":  "3.4",
-    "apkUrl":  "https://github.com/Xmy-Free/XmyMusic/releases/download/v3.4/app-release.apk",
-    "sha256":  "dc8156ee51ccfb93a600042be79f55ab8cec6fc14ef883e46b19b11d830fe159",
-    "size":  3489092,
-    "updateMessage":  "扫描曲库自动规范歌曲命名：去掉无损/Hi-Res等前缀标签、歌手括号前缀与尾部Live字样，只保留歌名，保留(中文版)等必要括号字段；修复左右滑动页面时玻璃拟态残影"
+    "versionCode": 17,
+    "versionName": "4.0",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.0/app-release.apk",
+    "sha256": "8a2d877deab68871febe96483bee987d94e4dbe216c410f830a3e0be4e559edd",
+    "size": 3524136,
+    "updateMessage": "悬浮窗按钮改为近透明玻璃拟态与微透明白色图标，展开后显示40秒并渐隐，无交互自动收缩回竖杠；首页按钮消除横线缝隙、图标填满并改为青蓝渐变玻璃；播放模式迁至迷你播放器，双击歌曲名上锁/解锁；去除左下音乐图标与歌手名；进度条滑块改为持续旋转的新app图标并区分已播放/未播放配色；歌手命名规范化；歌曲文件夹改为单层更透明玻璃、面积缩小并只显示数字计数"
 }
