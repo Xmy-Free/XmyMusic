@@ -1,8 +1,8 @@
 {
-    "versionCode": 19,
-    "versionName": "4.2",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.2/app-release.apk",
-    "sha256": "2a39b773b9636059605a5fd368f698b48a514828caefa93d0bb2f6e4b6c94ea9",
-    "size": 3524688,
-    "updateMessage": "E英文歌卡片名称精简为E英文；所有圆形按钮图标与悬浮窗图标适度缩小，留出更舒适边距；悬浮窗按钮与胶囊进一步增强透明玻璃拟态；右下角播放/暂停按钮图标改为白色并加深青蓝渐变底色；停止播放后进度条旋转图标自动停止转动"
+    "versionCode": 20,
+    "versionName": "4.3",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.3/app-release.apk",
+    "sha256": "68ae9d85a96d68c4422c341a35a011d8231b2eb4a451cc762309060ab859845e",
+    "size": 3524244,
+    "updateMessage": "悬浮窗内部玻璃改为几乎完全透明，去除灰黑底托，仅保留白色按钮图标与极淡玻璃光泽；首页歌曲文件夹布局固定在上方，不再随状态移动，露出壁纸星球区域；右下角播放/暂停按钮升级为高级青蓝渐变（冰青高光→清澈青蓝→深邃蓝）并加入顶部高光与细白描边"
 }
