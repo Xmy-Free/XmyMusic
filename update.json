@@ -1,8 +1,8 @@
 {
-    "versionCode": 26,
-    "versionName": "4.8",
-    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.8/app-release.apk",
-    "sha256": "dc45e9a0c32631eef61f4fda96dd7b91272e64ffc0c0f3b182f304e022714510",
-    "size": 3536844,
-    "updateMessage": "文件夹歌曲页播放次数改为写在歌曲左下角副标题同一行，格式如“周深 · 3:39 · 4次”，颜色与歌手、时长完全一致，移除右侧独立胶囊；保留播放次数降序排列、首页不展示、15 秒有效收听计数、持久化与自动更新能力"
+    "versionCode": 27,
+    "versionName": "4.9",
+    "apkUrl": "https://github.com/Xmy-Free/XmyMusic/releases/download/v4.9/app-release.apk",
+    "sha256": "6ba08410676add9d6a5dd16314308dca4e40a1cbf1e3628306141bde045b34ef",
+    "size": 3539476,
+    "updateMessage": "双击首页星球区域或星球右侧区域即可播放下一首（无装饰，歌曲锁生效时拦截）；冷启动首帧即显示底部迷你播放器并优先绘制首页；长按左下角歌名可同时修改歌曲名称与歌手名称，命中已有歌手文件夹自动移动归类，修改同步数据库并迁移播放次数"
 }
